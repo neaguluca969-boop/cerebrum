@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#030304">
+<title>Privacy: Cerebrum</title><meta name="description" content="What Cerebrum stores, what it sends and when.">
+<meta name="cerebrum-repo" content="neaguluca969-boop/cerebrum">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/png" href="./icon.png">
+  <script type="module" crossorigin src="./assets/links-BnyxxFWQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/links-BNo0cESP.css">
+</head><body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><a class="logo" href="./">CEREBRUM</a><nav aria-label="Pages"><a href="./#story">Story</a><a href="./#app">The app</a><a href="./#whatif">What if</a><a href="./privacy.html" aria-current="page">Privacy</a><a class="strong" href="./download.html">Download</a></nav></header>
+<main id="main" class="text">
+<h1>Privacy</h1>
+<p class="lead">Your brain stays on your computer. The makers of Cerebrum never receive it, and the app has no tracking.</p>
+<p>Written 28 December 2026, for version 2.0.0.</p>
+
+<h2>What the app stores</h2>
+<p>Everything is kept in the folder <code>%LOCALAPPDATA%\Cerebrum</code> on your PC.</p>
+<ul><li><b>Encrypted:</b> names, descriptions, quotes, the texts you import and conversations. The key lies in the same folder, in <code>open.key</code>.</li>
+<li><b>Not encrypted:</b> the type of each point, dates, scores, sizes, and which point is linked to which, without their names.</li>
+<li><b>Not encrypted:</b> backups you export, and files you put into the Inbox folder. Keep them somewhere safe.</li></ul>
+<p>Cerebrum opens without a password. The encryption doesn’t protect your notes from somebody who can use your Windows account. Don’t delete <code>open.key</code> and its spare: without them nobody can open the brain, including the makers.</p>
+
+<h2>What the app sends</h2>
+<p>With everything switched off, which is how it starts, Cerebrum sends nothing. Each of these happens only after you turn it on:</p>
+<dl><dt>Online access</dt><dd>Your PC opens the public pages you ask for and searches public sites for your interests. These include Wikipedia, GitHub, Hacker News, OpenAlex, Open Library, the Internet Archive, Bluesky, Mastodon, DEV, GitLab and TikTok. They see your internet address, the page that is opened, and the words or username searched for. They don’t get your notes.</dd>
+<dt>Brave Search</dt><dd>If you add your own Brave key, search words also go to Brave.</dd>
+<dt>Claude</dt><dd>If you add your own key, the text Claude works on is sent to Anthropic, the company behind it. Its terms then apply.</dd></dl>
+<p>The app keeps a list of everything it sent out, which you can read in its settings. It opens in Microsoft Edge or Google Chrome, and those browsers may contact their own makers.</p>
+
+<h2>What this website collects</h2>
+<p>This site has no cookies, ads, forms or visitor counting. It loads nothing from other sites.</p>
+<p>It is made to be hosted on GitHub Pages. GitHub records the internet addresses of visitors for security, and it also sees who downloads the file. That is described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+
+<h2>Other people</h2>
+<p>Your notes may mention other people. Write about them with care, and don’t import somebody else’s data unless they agreed.</p>
+
+<h2>Deleting everything</h2>
+<p>You can delete single things, a whole brain or your account in the app. To remove all of it, close Cerebrum and delete its program folder and <code>%LOCALAPPDATA%\Cerebrum</code>. That can’t be undone.</p>
+
+<h2>Questions</h2>
+<p><a id="issues" href="https://github.com/neaguluca969-boop/cerebrum/issues" hidden>Ask on the project’s page</a><span id="noissues">There is no contact address here yet.</span> Never post private things from your brain there, because everybody can read it.</p>
+</main>
+<footer><span>Cerebrum 2.0.0</span><a href="./">Start page</a><a href="./terms.html">Terms</a><a href="./licences.txt">Licences</a></footer>
+</body></html>
